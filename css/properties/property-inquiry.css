@@ -1,0 +1,64 @@
+.property-inquiry__container {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 80px;
+}
+
+@media (max-width: 1280px) {
+	.property-inquiry__container {
+		gap: 60px;
+	}
+}
+
+@media (max-width: 768px) {
+	.property-inquiry__container {
+		gap: 40px;
+	}
+}
+
+.property-inquiry__form{
+  padding: 100px;
+  border: 1px solid var(--grey-15);
+  border-radius: 12px;
+}
+
+.property-inquiry__grid{
+  display: grid;
+  grid-template-columns: repeat(4, minmax(316px,1fr));
+  gap: 50px;
+}
+.property-inquiry__fourth,
+
+.property-inquiry__first,
+.property-inquiry__thrd,
+.property-inquiry__second{
+display: flex;
+}
+
+.property-inquiry__first{
+  grid-column: 1 / 4 span;
+}
+
+.property-inquiry__fourth{
+  grid-column: 1 / 4 span;
+
+}
+.property-inquiry__thrd{
+  grid-column: 1 / 4 span;
+
+}
+.property-inquiry__second{
+  grid-column: 1 / 4 span;
+
+}
+
+.property-inquiry__field{
+  display: flex;
+}
+
+.property-inquiry__label-fieldset{
+  display: flex;
+  align-items: center;
+}
+

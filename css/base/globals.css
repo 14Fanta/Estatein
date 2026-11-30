@@ -1,1 +1,948 @@
-@import url(./root.css);.page_body{min-width:360px;background-color:var(--grey-08);color:#fff;font-family:var(--MAIN-family);font-weight:500;line-height:var(--line-height-text)}.container{width:min(var(--container-width),100% - var(--container-padding) * 2);margin-inline:auto}*:focus-visible{outline:2px solid var(--purple-65);outline-offset:3px;border-radius:2px}@media (max-width:1280px){.logo{max-width:113px;height:34px}}.second-title{font-weight:600;font-size:48px;margin-bottom:40px}@media (max-width:1280px){.second-title{font-size:38px;margin-bottom:32px}}@media (max-width:910px){.second-title{font-size:28px;margin-bottom:22px}}ul,menu,nav{list-style-type:none;padding-left:0;margin-left:0}a{text-decoration:none;color:#fff}section{padding-bottom:150px}@media (max-width:1440px){section{padding-bottom:120px}}@media (max-width:910px){section{padding-bottom:80px}}div>section{padding-bottom:0}article>main>section{padding-bottom:0}article>header{background-color:var(--grey-08)}.header_menu-link[href='/'],.button{transition:opacity var(--transition-time) ease,color var(--transition-time) ease}.button:hover{opacity:var(--opacity-7)}.button:active{opacity:var(--opacity-6);color:var(--purple-60)}.wrapper{display:flex;justify-content:space-between;align-items:center;gap:266px;margin-bottom:80px}@media (max-width:1280px){.wrapper{margin-bottom:60px}}@media (max-width:968px){.wrapper{margin-bottom:40px}}.text-grey{font-size:18px;font-weight:500;color:var(--grey-60)}@media (max-width:1280px){.text-grey{font-size:16px}}@media (max-width:910px){.text-grey{font-size:14px}}.title-card{font-size:24px;font-weight:600}@media (max-width:910px){.title-card{font-size:20px}}@media (max-width:568px){.title-card{font-size:18px}}.wrapper-button{flex-shrink:0;padding:18px 24px;border-radius:10px;background-color:var(--grey-10);border:1px solid var(--grey-15)}@media (width <=910px){.wrapper-button{position:absolute;bottom:8px;font-size:14px;padding:14px 20px}}.cards-switch__wrapper{display:flex;justify-content:space-between;align-items:center;grid-column:span 3}@media (max-width:910px){.cards-switch__wrapper{position:relative;flex-direction:column;align-items:end;justify-content:center}}.cards-switch__wrapper{margin-top:50px;padding-top:20px;border-top:1px solid var(--grey-15)}@media (max-width:710px){.cards-switch__wrapper{margin-top:30px}}.cards-slide{color:var(--grey-60);font-size:20px}.cards-slide--accent{color:var(--absolute-white)}.cards-buttons__wrapper{display:flex;gap:10px}@media (max-width:910px){.cards-buttons__wrapper{gap:68px}}@media (any-hover:hover){.cards-button:hover{color:var(--absolute-white)}.cards-button:active{color:var(--purple-60)}}.cards-arrow{fill:currentColor}.cards-arrow__right{transform:rotate(180deg)}.cards-button{border:1px solid var(--grey-15);padding:14px;border-radius:69px;color:gray;transition:color var(--transition-time) var(--ease)}@media (max-width:910px){.cards-button{padding:10px}.cards-slide{position:absolute;right:60px;top:34px;font-size:14px}}.decoration-stars{position:relative}.decoration-stars__img{display:inline-block;width:67px;height:30px;position:absolute;bottom:18px;left:-10px}@media (max-width:1440px){.decoration-stars__img{bottom:12px;width:55px;height:24px}}@media (max-width:978px){.decoration-stars__img{bottom:8px;width:46px;height:20px}}.grid-gap-cards{gap:30px}@media (max-width:1280px){.grid-gap-cards{gap:20px}}@media (max-width:968px){.grid-gap-cards{gap:10px}}
+@import url(./root.css);
+.page {
+	scroll-behavior: smooth;
+}
+
+.page__body {
+	min-width: 360px;
+	background-color: var(--grey-08);
+	color: #fff;
+	font-family: var(--MAIN-family);
+	font-weight: 500;
+	line-height: var(--line-height-text);
+}
+.container {
+	width: min(var(--container-width), 100% - var(--container-padding) * 2);
+	margin-inline: auto;
+}
+*:focus-visible {
+	outline: 2px solid var(--purple-65);
+	outline-offset: 3px;
+	border-radius: 2px;
+}
+
+
+
+input[type='radio'] {
+
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  background-color: var(--grey-10);
+  border: 1px solid var(--purple-60);
+  border-radius: 100%;
+  transition: var(--transition);
+}
+
+input[type='radio']:checked {
+  background-color: var(--purple-60);
+}
+
+
+:target {
+	scroll-margin-top: 200px;
+}
+
+@media (max-width: 1280px) {
+	.logo {
+		max-width: 113px;
+		height: 34px;
+	}
+}
+.second-title {
+	font-weight: 600;
+	font-size: 48px;
+	margin-bottom: 40px;
+	line-height: 150%;
+}
+@media (max-width: 1280px) {
+	.second-title {
+		font-size: 38px;
+		margin-bottom: 32px;
+	}
+}
+@media (max-width: 910px) {
+	.second-title {
+		font-size: 28px;
+		margin-bottom: 22px;
+	}
+}
+ul,
+menu,
+nav {
+	list-style-type: none;
+	padding-left: 0;
+	margin-left: 0;
+}
+a {
+	text-decoration: none;
+	color: #fff;
+}
+section {
+	padding-bottom: 150px;
+}
+@media (max-width: 1440px) {
+	section {
+		padding-bottom: 120px;
+	}
+}
+@media (max-width: 910px) {
+	section {
+		padding-bottom: 80px;
+	}
+}
+div > section {
+	padding-bottom: 0;
+}
+article > main > section {
+	padding-bottom: 0;
+}
+article > header {
+	background-color: var(--grey-08);
+}
+.header_menu-link[href='/'],
+.button {
+	transition:
+		opacity var(--transition-time) ease,
+		color var(--transition-time) ease;
+}
+.button:hover {
+	opacity: var(--opacity-7);
+}
+.button:active {
+	opacity: var(--opacity-6);
+	color: var(--purple-60);
+}
+.wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 266px;
+	margin-bottom: 80px;
+}
+@media (max-width: 1280px) {
+	.wrapper {
+		margin-bottom: 60px;
+	}
+}
+@media (max-width: 968px) {
+	.wrapper {
+		margin-bottom: 40px;
+	}
+}
+.text-grey {
+	font-size: 18px;
+	font-weight: 500;
+	color: var(--grey-60);
+}
+@media (max-width: 1280px) {
+	.text-grey {
+		font-size: 16px;
+	}
+}
+@media (max-width: 910px) {
+	.text-grey {
+		font-size: 14px;
+	}
+}
+.title-card {
+	font-size: 24px;
+	font-weight: 600;
+}
+@media (max-width: 910px) {
+	.title-card {
+		font-size: 20px;
+	}
+}
+@media (max-width: 568px) {
+	.title-card {
+		font-size: 18px;
+	}
+}
+.wrapper-button {
+	flex-shrink: 0;
+	padding: 18px 24px;
+	border-radius: 10px;
+	background-color: var(--grey-10);
+	border: 1px solid var(--grey-15);
+}
+@media (width <=910px) {
+	.wrapper-button {
+		position: absolute;
+		bottom: 8px;
+		font-size: 14px;
+		padding: 14px 20px;
+	}
+}
+.cards-switch__wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	grid-column: span 3;
+}
+@media (max-width: 910px) {
+	.cards-switch__wrapper {
+		position: relative;
+		flex-direction: column;
+		align-items: end;
+		justify-content: center;
+	}
+}
+.cards-switch__wrapper {
+	margin-top: 50px;
+	padding-top: 20px;
+	border-top: 1px solid var(--grey-15);
+}
+
+@media (max-width: 710px) {
+	.cards-switch__wrapper {
+		margin-top: 30px;
+	}
+}
+.cards-slide {
+	color: var(--grey-60);
+	font-size: 20px;
+}
+.cards-slide--accent {
+	color: var(--absolute-white);
+}
+.cards-buttons__wrapper {
+	display: flex;
+	gap: 10px;
+}
+@media (max-width: 910px) {
+	.cards-buttons__wrapper {
+		gap: 68px;
+	}
+}
+@media (any-hover: hover) {
+	.cards-button:hover {
+		color: var(--absolute-white);
+	}
+	.cards-button:active {
+		color: var(--purple-60);
+	}
+}
+.cards-arrow {
+	fill: currentColor;
+}
+.cards-arrow__right {
+	transform: rotate(180deg);
+}
+.cards-button {
+	border: 1px solid var(--grey-15);
+	padding: 14px;
+	border-radius: 69px;
+	color: var(--grey-50);
+	transition: color var(--transition-time) var(--ease);
+}
+@media (max-width: 910px) {
+	.cards-button {
+		padding: 10px;
+	}
+	.cards-slide {
+		position: absolute;
+		right: 60px;
+		top: 34px;
+		font-size: 14px;
+	}
+}
+.decoration-stars {
+	width: 100%;
+	position: relative;
+}
+.decoration-stars__img {
+	display: inline-block;
+	width: 67px;
+	height: 30px;
+	position: absolute;
+	top: -30px;
+	left: -18px;
+}
+@media (max-width: 1440px) {
+	.decoration-stars__img {
+		bottom: 12px;
+		width: 55px;
+		height: 24px;
+	}
+}
+@media (max-width: 978px) {
+	.decoration-stars__img {
+		bottom: 8px;
+		width: 46px;
+		height: 20px;
+	}
+}
+.grid-gap-cards {
+	gap: 30px;
+}
+@media (max-width: 1280px) {
+	.grid-gap-cards {
+		gap: 20px;
+	}
+}
+@media (max-width: 968px) {
+	.grid-gap-cards {
+		gap: 10px;
+	}
+}
+
+.title-second {
+	font-size: 48px;
+	font-weight: 600;
+	text-wrap: nowrap;
+	line-height: 150%;
+}
+
+@media (max-width: 1280px) {
+	.title-second {
+		font-size: 48px;
+	}
+}
+
+@media (max-width: 768px) {
+	.title-second {
+		font-size: 28px;
+		text-wrap: wrap;
+	}
+}
+
+.form svg {
+	pointer-events: none;
+}
+
+.form-send {
+	display: flex;
+	transition: color var(--transition-time);
+}
+
+.form-send:hover {
+	color: var(--purple-60);
+}
+
+.form-ico {
+	fill: currentColor;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+.grid-layer {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+/* ============================================================
+   АНИМАЦИИ ESTATEIN — тёмная премиум-тема
+   ============================================================ */
+
+/* ---------- Появление при скролле ---------- */
+.has-anim .reveal {
+	opacity: 0;
+	transform: translateY(28px);
+	transition:
+		opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+		transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+	transition-delay: var(--reveal-delay, 0ms);
+	will-change: opacity, transform;
+}
+
+.has-anim .reveal.is-visible {
+	opacity: 1;
+	transform: none;
+}
+
+/* ---------- Заголовки и текст: мягкий сдвиг вверх ---------- */
+.has-anim .reveal--up {
+	transform: translateY(40px);
+}
+
+.has-anim .reveal--left {
+	transform: translateX(-40px);
+}
+
+.has-anim .reveal--right {
+	transform: translateX(40px);
+}
+
+/* ---------- Карточки: подъём + фиолетовое свечение ---------- */
+.properties__cards-card,
+.clients__wrapper-comment,
+.faq__card-card,
+.hero__services-card {
+	transition:
+		transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+		border-color 0.5s ease,
+		box-shadow 0.5s ease;
+}
+
+@media (any-hover: hover) {
+	.properties__cards-card:hover,
+	.clients__wrapper-comment:hover,
+	.faq__card-card:hover,
+	.hero__services-card:hover {
+		transform: translateY(-10px);
+		border-color: color-mix(in srgb, var(--purple-60) 45%, transparent);
+		box-shadow:
+			0 30px 60px -25px color-mix(in srgb, var(--purple-60) 55%, transparent),
+			0 0 45px -12px color-mix(in srgb, var(--purple-60) 30%, transparent);
+	}
+}
+
+/* ---------- Зум фото в карточках ---------- */
+.properties__cards-img,
+.clients__wrapper-avatar {
+	display: block;
+	overflow: hidden;
+	border-radius: inherit;
+}
+
+.properties__cards-img img,
+.clients__wrapper-avatar img {
+	display: block;
+	width: 100%;
+	height: auto;
+	transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (any-hover: hover) {
+	.properties__cards-card:hover .properties__cards-img img,
+	.clients__wrapper-comment:hover .clients__wrapper-avatar img {
+		transform: scale(1.08);
+	}
+}
+
+/* ---------- Блик на кнопках ---------- */
+.wrapper-button,
+.properties__cards-more,
+.hero__content-button,
+.footer__property-button {
+	position: relative;
+	overflow: hidden;
+	isolation: isolate;
+}
+
+.wrapper-button::after,
+.properties__cards-more::after,
+.hero__content-button::after,
+.footer__property-button::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -80%;
+	width: 45%;
+	height: 100%;
+	background: linear-gradient(
+		115deg,
+		transparent,
+		rgba(255, 255, 255, 0.32),
+		transparent
+	);
+	transform: skewX(-20deg);
+	transition: left 0.6s ease;
+	pointer-events: none;
+	z-index: 1;
+}
+
+@media (any-hover: hover) {
+	.wrapper-button:hover::after,
+	.properties__cards-more:hover::after,
+	.hero__content-button:hover::after,
+	.footer__property-button:hover::after {
+		left: 125%;
+	}
+}
+
+/* ---------- Анимированное подчёркивание ссылок ---------- */
+.properties__cards-link,
+.header_menu-link,
+.footer__navigation-link,
+.footer__terms {
+	text-decoration: none;
+	background-image: linear-gradient(var(--purple-65), var(--purple-65));
+	background-size: 0% 1px;
+	background-position: 0 100%;
+	background-repeat: no-repeat;
+	transition:
+		background-size 0.4s ease,
+		opacity var(--transition-time) ease-out;
+}
+
+@media (any-hover: hover) {
+	.properties__cards-link:hover,
+	.header_menu-link:hover,
+	.footer__navigation-link:hover,
+	.footer__terms:hover {
+		background-size: 100% 1px;
+	}
+}
+
+/* ---------- «Дыхание» декоративных звёзд ---------- */
+.decoration-stars__img {
+	animation: stars-twinkle 5s ease-in-out infinite;
+	transform-origin: center;
+}
+
+@keyframes stars-twinkle {
+	0%,
+	100% {
+		opacity: 0.4;
+		transform: scale(1) rotate(0deg);
+	}
+	50% {
+		opacity: 1;
+		transform: scale(1.12) rotate(5deg);
+	}
+}
+
+/* ---------- Плавающий декор в hero ---------- */
+.hero__img-decorate {
+	animation: hero-float 6s ease-in-out infinite;
+}
+
+@keyframes hero-float {
+	0%,
+	100% {
+		transform: translateY(0) rotate(0deg);
+	}
+	50% {
+		transform: translateY(-16px) rotate(8deg);
+	}
+}
+/* ----------------------------------- */
+.hero__services-icon-wrapper {
+	transition:
+		transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1),
+		background-color 0.5s ease;
+}
+
+@media (any-hover: hover) {
+	.hero__services-card:hover .hero__services-icon-wrapper {
+		transform: scale(1.12) rotate(-6deg);
+	}
+}
+
+.clients__wrapper-star {
+	transition: transform 0.3s ease;
+}
+
+@media (any-hover: hover) {
+	.clients__wrapper-comment:hover .clients__wrapper-star {
+		animation: star-pop 0.5s ease;
+	}
+	.clients__wrapper-comment:hover .clients__wrapper-star:nth-child(2) {
+		animation-delay: 0.05s;
+	}
+	.clients__wrapper-comment:hover .clients__wrapper-star:nth-child(3) {
+		animation-delay: 0.1s;
+	}
+	.clients__wrapper-comment:hover .clients__wrapper-star:nth-child(4) {
+		animation-delay: 0.15s;
+	}
+	.clients__wrapper-comment:hover .clients__wrapper-star:nth-child(5) {
+		animation-delay: 0.2s;
+	}
+}
+
+@keyframes star-pop {
+	0% {
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(1.25) rotate(10deg);
+		color: var(--purple-65);
+	}
+	100% {
+		transform: scale(1);
+	}
+}
+
+/* ---------- Кнопки-стрелки слайдера ---------- */
+.cards-button {
+	transition:
+		transform 0.3s ease,
+		color var(--transition-time) var(--ease),
+		border-color 0.3s ease,
+		box-shadow 0.3s ease;
+}
+
+.cards-arrow {
+	transition: transform 0.3s ease;
+}
+
+@media (any-hover: hover) {
+	.cards-button:hover {
+		border-color: color-mix(in srgb, var(--purple-60) 50%, transparent);
+		box-shadow: 0 0 20px -6px color-mix(in srgb, var(--purple-60) 55%, transparent);
+	}
+
+
+}
+
+/* ---------- Соцсети в футере ---------- */
+.footer__social-link {
+	display: inline-block;
+	transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (any-hover: hover) {
+	.footer__social-link:hover {
+		transform: translateY(-6px) scale(1.08);
+	}
+}
+
+/* ---------- Логотип ---------- */
+.logo {
+	transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+@media (any-hover: hover) {
+	.logo:hover {
+		opacity: 0.85;
+		transform: scale(1.03);
+	}
+}
+
+/* ---------- Доступность: уважаем prefers-reduced-motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+	.has-anim .reveal {
+		opacity: 1 !important;
+		transform: none !important;
+		transition: none !important;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.001ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.001ms !important;
+	}
+}
+
+/* ============================================================
+   АНИМАЦИИ ABOUT US — тёмная премиум-тема
+   ============================================================ */
+
+/* ---------- Появление при скролле ---------- */
+.has-anim .reveal {
+	opacity: 0;
+	transform: translateY(28px);
+	transition:
+		opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+		transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+	transition-delay: var(--reveal-delay, 0ms);
+	will-change: opacity, transform;
+}
+
+.has-anim .reveal.is-visible {
+	opacity: 1;
+	transform: none;
+}
+
+.has-anim .reveal--left {
+	transform: translateX(-40px);
+}
+
+.has-anim .reveal--right {
+	transform: translateX(40px);
+}
+
+/* ---------- «Дыхание» звёзд (общее) ---------- */
+.decoration-stars__img {
+	animation: stars-twinkle 5s ease-in-out infinite;
+	transform-origin: center;
+}
+
+@keyframes stars-twinkle {
+	0%, 100% {
+		opacity: 0.4;
+		transform: scale(1) rotate(0deg);
+	}
+	50% {
+		opacity: 1;
+		transform: scale(1.12) rotate(5deg);
+	}
+}
+
+/* ---------- HERO: парящая картинка ---------- */
+.hero__img-us {
+	animation: hero-float 7s ease-in-out infinite;
+}
+
+@keyframes hero-float {
+	0%, 100% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-18px);
+	}
+}
+
+/* Статистика (200+ / 10k+ / 16+) — мягкое появление */
+.hero__content-item {
+	transition:
+		transform 0.4s ease,
+		opacity 0.4s ease;
+}
+
+@media (any-hover: hover) {
+	.hero__content-item:hover {
+		transform: translateY(-6px);
+	}
+	.hero__content-item:hover .hero__content-item__title {
+		color: var(--purple-65);
+	}
+}
+
+.hero__content-item__title {
+	transition: color 0.3s ease;
+}
+
+/* ---------- OUR JOURNEY (Our Values): карточки-ценности ---------- */
+.our-journey-item,
+.achievements__item {
+	transition:
+		transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+		border-color 0.5s ease,
+		box-shadow 0.5s ease,
+		background-color 0.5s ease;
+}
+
+@media (any-hover: hover) {
+	.our-journey-item:hover,
+	.achievements__item:hover {
+		transform: translateY(-10px);
+		border-color: color-mix(in srgb, var(--purple-60) 45%, transparent);
+		box-shadow:
+			0 30px 60px -25px color-mix(in srgb, var(--purple-60) 55%, transparent),
+			0 0 45px -12px color-mix(in srgb, var(--purple-60) 30%, transparent);
+	}
+}
+
+/* Иконка ценности: «пружинит» и светится */
+.our-journey-item__icon {
+	transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (any-hover: hover) {
+	.our-journey-item:hover .our-journey-item__icon {
+		transform: scale(1.18) rotate(-8deg);
+	}
+}
+
+/* ---------- EXPERIENCE (шаги): каскад + подсветка номера ---------- */
+.experience__item {
+	transition:
+		transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+		border-color 0.5s ease,
+		box-shadow 0.5s ease;
+}
+
+.experience__item-step {
+	transition:
+		color 0.3s ease,
+		text-shadow 0.3s ease,
+		transform 0.3s ease;
+}
+
+@media (any-hover: hover) {
+	.experience__item:hover {
+		transform: translateX(8px);
+		border-color: color-mix(in srgb, var(--purple-60) 40%, transparent);
+		box-shadow: 0 20px 45px -20px color-mix(in srgb, var(--purple-60) 45%, transparent);
+	}
+	.experience__item:hover .experience__item-step {
+		color: var(--purple-65);
+		text-shadow: 0 0 24px color-mix(in srgb, var(--purple-60) 70%, transparent);
+		transform: scale(1.05);
+	}
+}
+
+/* ---------- TEAM: карточки команды ---------- */
+.team__section-item {
+	transition:
+		transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+		border-color 0.5s ease,
+		box-shadow 0.5s ease;
+}
+
+@media (any-hover: hover) {
+	.team__section-item:hover {
+		transform: translateY(-10px);
+		border-color: color-mix(in srgb, var(--purple-60) 45%, transparent);
+		box-shadow:
+			0 30px 60px -25px color-mix(in srgb, var(--purple-60) 55%, transparent),
+			0 0 45px -12px color-mix(in srgb, var(--purple-60) 30%, transparent);
+	}
+}
+
+/* Зум фото сотрудника */
+.team__section-media {
+	display: block;
+	overflow: hidden;
+}
+
+.team__section-img {
+	display: block;
+	transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (any-hover: hover) {
+	.team__section-item:hover .team__section-img {
+		transform: scale(1.08);
+	}
+}
+
+/* Кнопка «связаться» (птичка) — появляется при наведении */
+.team__section-btn {
+	transition:
+		transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+		opacity 0.4s ease;
+}
+
+@media (any-hover: hover) {
+	.team__section-item:hover .team__section-btn {
+		transform: scale(1.15) rotate(8deg);
+	}
+}
+
+/* Поле «Say Hello»: свечение при фокусе */
+.team__section-input {
+	transition:
+		border-color 0.3s ease,
+		box-shadow 0.3s ease;
+}
+
+.team__section-input:focus {
+	outline: none;
+	border-color: var(--purple-60);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--purple-60) 30%, transparent);
+}
+
+/* Кнопка отправки */
+.team__form-send {
+	transition: transform 0.3s ease;
+}
+
+@media (any-hover: hover) {
+	.team__form-send:hover {
+		transform: scale(1.15);
+	}
+}
+
+/* ---------- CLIENTS-US: карточки клиентов ---------- */
+.clients-us__card-post {
+	transition:
+		transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+		border-color 0.5s ease,
+		box-shadow 0.5s ease;
+}
+
+@media (any-hover: hover) {
+	.clients-us__card-post:hover {
+		transform: translateY(-10px);
+		border-color: color-mix(in srgb, var(--purple-60) 45%, transparent);
+		box-shadow:
+			0 30px 60px -25px color-mix(in srgb, var(--purple-60) 55%, transparent),
+			0 0 45px -12px color-mix(in srgb, var(--purple-60) 30%, transparent);
+	}
+}
+
+/* Кнопка «Visit Website»: блик */
+.clients-us__button-visit {
+	position: relative;
+	overflow: hidden;
+}
+
+.clients-us__button-visit::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -80%;
+	width: 45%;
+	height: 100%;
+	background: linear-gradient(115deg, transparent, rgba(255,255,255,0.32), transparent);
+	transform: skewX(-20deg);
+	transition: left 0.6s ease;
+	pointer-events: none;
+}
+
+@media (any-hover: hover) {
+	.clients-us__button-visit:hover::after {
+		left: 125%;
+	}
+}
+
+/* ---------- Слайдер-стрелки (About Us) ---------- */
+.slider-switch__button {
+	transition:
+		transform 0.3s ease,
+		color var(--transition-time) var(--ease),
+		border-color 0.3s ease,
+		box-shadow 0.3s ease;
+}
+
+.slider-switch__arrow {
+	transition: transform 0.3s ease;
+}
+
+@media (any-hover: hover) {
+	.slider-switch__button:hover {
+		border-color: color-mix(in srgb, var(--purple-60) 50%, transparent);
+		box-shadow: 0 0 20px -6px color-mix(in srgb, var(--purple-60) 55%, transparent);
+	}
+}
+
+/* ---------- Блик на главных кнопках (общее) ---------- */
+.wrapper-button,
+.footer__property-button,
+.hero__content-button {
+	position: relative;
+	overflow: hidden;
+}
+
+.wrapper-button::after,
+.footer__property-button::after,
+.hero__content-button::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -80%;
+	width: 45%;
+	height: 100%;
+	background: linear-gradient(115deg, transparent, rgba(255,255,255,0.32), transparent);
+	transform: skewX(-20deg);
+	transition: left 0.6s ease;
+	pointer-events: none;
+}
+
+@media (any-hover: hover) {
+	.wrapper-button:hover::after,
+	.footer__property-button:hover::after,
+	.hero__content-button:hover::after {
+		left: 125%;
+	}
+}
+
+/* ---------- Доступность ---------- */
+@media (prefers-reduced-motion: reduce) {
+	.has-anim .reveal {
+		opacity: 1 !important;
+		transform: none !important;
+		transition: none !important;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.001ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.001ms !important;
+	}
+}

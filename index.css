@@ -7,11 +7,33 @@
 @import url('./css/base/fonts.css');
 
 /* FILES */
-/* Home PAGE */
+
+/*====*/
+
+/* GLOBALS */
 @import url('./css/header.css');
+@import url('./css/footer.css');
+
+/*====*/
+
+/* Home PAGE */
+
 @import url('./css/hero.css');
 @import url('./css/properties.css');
 @import url('./css/clients.css');
 @import url('./css/faq.css');
-@import url('./css/footer.css');
 
+/* About Us PAGE */
+
+@import url('./css/about-us/hero-us.css');
+@import url('./css/about-us/our-journey.css');
+@import url('./css/about-us/achievements.css');
+@import url('./css/about-us/experience.css');
+@import url('./css/about-us/team.css');
+@import url('./css/about-us/clients-us.css');
+
+/* Properties PAGE */
+
+@import url('./css/properties/hero-prop.css');
+@import url('./css/properties/possibility.css');
+@import url('./css/properties/property-inquiry.css');

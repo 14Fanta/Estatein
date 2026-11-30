@@ -1,0 +1,219 @@
+/* ===== Our Journey ===== */
+
+.our-journey__container::before {
+	content: '';
+	display: inline-block;
+}
+
+.our-journey__container {
+	display: flex;
+	align-items: center;
+	gap: 60px;
+}
+
+/* ----- Левая часть ----- */
+.our-journey__content {
+  position: relative;
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 35px;
+}
+
+.our-journey__list {
+	--space: 32px; 
+	flex: 1.4;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	padding: 60px;
+	border-radius: 12px;
+	border: 1px solid var(--grey-15);
+	background-color: var(--grey-08);
+	box-shadow: var(--box-shadow-border);
+}
+
+@media (width <= 1280px) {
+	.our-journey__list {
+		border-radius: 10px;
+	}
+}
+
+/* ----- Карточка ----- */
+.our-journey-item {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	padding: var(--space);
+	border-radius: 10px;
+	transition: background-color .35s ease, box-shadow .35s ease;
+}
+
+/* Hover-подсветка карточки */
+.our-journey-item:hover {
+	box-shadow: inset 0 0 0 1px rgba(155, 140, 255, .32), 0 18px 40px -24px rgba(0, 0, 0, .65);
+	box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--purple-60, #9b8cff) 32%, transparent), 0 18px 40px -24px rgba(0, 0, 0, .65);
+}
+
+/* Внешние края без отступов, чтобы контент стоял по краю */
+.our-journey-item:nth-child(odd) {
+	padding-left: 0;
+}
+.our-journey-item:nth-child(even) {
+	padding-right: 0;
+}
+.our-journey-item:nth-child(n + 3) {
+	padding-bottom: 0;
+}
+
+/* Горизонтальная линия между рядами */
+.our-journey-item:nth-child(-n + 2) {
+	padding-top: 0;
+	border-bottom: 1px solid var(--grey-15);
+}
+
+/* Вертикальная линия с зазором у центра */
+.our-journey-item:nth-child(odd)::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: 1px;
+	background-color: var(--grey-15);
+}
+.our-journey-item:nth-child(1)::after {
+	bottom: var(--space);
+}
+.our-journey-item:nth-child(3)::after {
+	top: var(--space);
+}
+
+/* ----- Заголовок ячейки ----- */
+.our-journey-item > header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	background-color: transparent; /* было var(--grey-08) — иначе подсветка ляжет полосой */
+}
+
+.our-journey-item__icon {
+	flex-shrink: 0;
+	overflow: visible;
+	transition: transform .35s ease, filter .35s ease;
+}
+
+/* Hover: иконка приподнимается и слегка светится */
+.our-journey-item:hover .our-journey-item__icon {
+	transform: translateY(-4px) scale(1.08) rotate(-5deg);
+	filter: drop-shadow(0 8px 16px rgba(155, 140, 255, .45));
+	filter: drop-shadow(0 8px 16px color-mix(in srgb, var(--purple-60, #9b8cff) 45%, transparent));
+}
+
+.our-journey-title {
+	font-size: 24px;
+	font-weight: 600;
+	text-wrap: nowrap;
+	transition: color .35s ease, transform .35s ease;
+}
+
+.our-journey-item:hover .our-journey-title {
+	color: var(--purple-60, #9b8cff);
+	transform: translateX(4px);
+}
+
+/* ===== Адаптив ===== */
+
+@media (max-width: 1280px) {
+	.our-journey__content {
+		gap: 25px;
+	}
+
+	.our-journey__list {
+		--space: 24px;
+		padding: 50px;
+	}
+
+	.our-journey-title {
+		font-size: 20px;
+	}
+}
+
+@media (max-width: 976px) {
+	.our-journey__container {
+		flex-direction: column;
+		gap: 40px;
+	}
+
+	.our-journey__content {
+		gap: 15px;
+	}
+
+	.our-journey__list {
+		--space: 20px;
+		grid-template-columns: 1fr;
+		padding: 24px;
+	}
+
+	.our-journey-item:nth-child(n) {
+		padding: var(--space) 0;
+		border-bottom: 1px solid var(--grey-15);
+	}
+	.our-journey-item:nth-child(n)::after {
+		display: none;
+	}
+	.our-journey-item:first-child {
+		padding-top: 0;
+	}
+	.our-journey-item:last-child {
+		padding-bottom: 0;
+		border-bottom: none;
+	}
+
+	.our-journey-title {
+		font-size: 18px;
+	}
+}
+
+/* ===== Появление при скролле (без JS) ===== */
+
+@keyframes j-fade-up {
+	from { opacity: 0; transform: translateY(30px); }
+	to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes j-fade-in {
+	from { opacity: 0; }
+	to   { opacity: 1; }
+}
+
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.our-journey__content {
+			animation: j-fade-up .8s cubic-bezier(.22, .61, .36, 1) both;
+			animation-timeline: view();
+			animation-range: entry 0% entry 45%;
+		}
+
+		.our-journey__list {
+			animation: j-fade-in .8s ease both;
+			animation-timeline: view();
+			animation-range: entry 5% entry 50%;
+		}
+
+		.our-journey-item {
+			animation: j-fade-up .7s cubic-bezier(.22, .61, .36, 1) both;
+			animation-timeline: view();
+			animation-range: entry 10% entry 45%;
+		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.our-journey-item,
+	.our-journey-item__icon,
+	.our-journey-title {
+		transition: none;
+	}
+}
