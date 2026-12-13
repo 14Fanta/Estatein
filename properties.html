@@ -288,7 +288,7 @@
 								<h3 class="properties__cards-title">Seaside Serenity Villa</h3>
 								<p class="properties__cards-text">
 									Wake up to the soothing melody of waves. This beachfront villa
-									offers... Read More
+									offers... 
 									<a
 										href="#"
 										class="properties__cards-link"
@@ -343,18 +343,15 @@
 								</a>
 							</div>
 						</article>
-						<article class="properties__cards-card">
+						<article class="properties__cards-card properties__cards-card-prop">
 							<picture class="properties__cards-img">
 								<source
 									srcset="./others/img/properties/Cottage.webp"
 									type="image/webp"
 								/>
-								<img
-									width="423"
-									height="318"
-									src="./others/img/properties/Cottage.jpg"
-									alt="Стеклянное офисное высотное здание с освещёнными окнами на фоне фиолетового вечернего неба."
-								/>
+								<img width="423" height="318" src="./others/img/properties/Cottage.jpg"
+								alt="Стеклянное офисное высотное здание с освещёнными окнами на фоне фиолетового
+								вечернего неба." />
 							</picture>
 							<div class="properties_cards-content_up">
 								<h3 class="properties__cards-title">Rustic Retreat Cottage</h3>
@@ -423,126 +420,146 @@
 					</p>
 					<form class="property-inquiry__form">
 						<div class="property-inquiry__grid">
-							<div class="property-inquiry__first">
-								<div class="property-inquiry__field">
-									<label for="first-name" class="property-inquiry__label"
-										>First Name</label
-									>
-									<input
-										type="text"
-										class="property-inquiry__input"
-										id="first-name"
-										placeholder="Enter First Name"
-									/>
-								</div>
-								<div class="property-inquiry__field">
-									<label for="last-name" class="property-inquiry__label"
-										>Last Name</label
-									>
-									<input
-										type="text"
-										class="property-inquiry__input"
-										id="last-name"
-										placeholder="Enter Last Name"
-									/>
-								</div>
-								<div class="property-inquiry__field">
-									<label for="email" class="property-inquiry__label"
-										>Email</label
-									>
-									<input
-										type="email"
-										class="property-inquiry__input"
-										id="email"
-										placeholder="Enter your Email"
-									/>
-								</div>
-								<div class="property-inquiry__field">
-									<label for="phone" class="property-inquiry__label"
-										>Phone</label
-									>
-									<input
-										type="tel"
-										class="property-inquiry__input"
-										id="phone"
-										placeholder="Enter Phone Number"
-									/>
-								</div>
+							<div class="property-inquiry__field">
+								<label for="first-name" class="property-inquiry__label">
+									First Name
+								</label>
+								<input
+									type="text"
+									class="property-inquiry__input"
+									id="first-name"
+									placeholder="Enter First Name"
+								/>
 							</div>
-							<div class="property-inquiry__second">
-								<div class="property-inquiry__field">
-									<label for="location_form" class="property-inquiry__label"
-										>Preferred Location</label
-									>
-									<select name="location_form" id="location_form">
-										<option value="" selected disabled>Select Location</option>
-										<option value="moscow">Moscow</option>
-										<option value="saint-petersburg">Saint Petersburg</option>
-										<option value="krasnodar">Krasnodar</option>
-									</select>
-								</div>
-								<div class="property-inquiry__field">
-									<label for="type_form" class="property-inquiry__label"
-										>Property Type</label
-									>
-									<select name="type_form" id="type_form">
-										<option value="" selected disabled>
-											Select Property Type
-										</option>
-										<option value="apartment">Apartment</option>
-										<option value="house">House</option>
-										<option value="villa">Villa</option>
-									</select>
-								</div>
-								<div class="property-inquiry__field">
-									<label for="bathrooms__form" class="property-inquiry__label"
-										>No. of Bathrooms</label
-									>
-									<select name="bathrooms__form" id="bathrooms__form">
-										<option value="" selected disabled>
-											Select no. of Bathrooms
-										</option>
-										<option value="moscow">Huge</option>
-										<option value="saint-petersburg">Medium</option>
-										<option value="krasnodar">Small</option>
-									</select>
-								</div>
-								<div class="property-inquiry__field">
-									<label for="bedrooms__form" class="property-inquiry__label"
-										>No. of Bedrooms</label
-									>
-									<select name="bedrooms_form" id="bedrooms_form">
-										<option value="" selected disabled>
-											Select no. of Bedrooms
-										</option>
-										<option value="apartment">Rich</option>
-										<option value="house">Medium</option>
-										<option value="villa">Poor</option>
-									</select>
-								</div>
+							<div class="property-inquiry__field">
+								<label for="last-name" class="property-inquiry__label">
+									Last Name
+								</label>
+								<input
+									type="text"
+									class="property-inquiry__input"
+									id="last-name"
+									placeholder="Enter Last Name"
+								/>
 							</div>
-							<div class="property-inquiry__thrd">
-								<div class="property-inquiry__field">
-									<label for="budget" class="property-inquiry__label"
-										>Budget</label
-									>
-									<select name="budget" id="budget">
-										<option value="" selected disabled>Select Budget</option>
-										<option value="0-100k">$0 – $100k</option>
-										<option value="100k-500k">$100k – $500k</option>
-										<option value="500k-1m">$500k – $1M</option>
-									</select>
-								</div>
-								<div class="property-inquiry__field">
-									<fieldset class="property-inquiry__fieldset">
-										<legend>Preferred Contact Method</legend>
+							<div class="property-inquiry__field">
+								<label for="email" class="property-inquiry__label">Email</label>
+								<input
+									type="email"
+									class="property-inquiry__input"
+									id="email"
+									placeholder="Enter your Email"
+								/>
+							</div>
+							<div class="property-inquiry__field">
+								<label for="phone" class="property-inquiry__label">Phone</label>
+								<input
+									type="tel"
+									class="property-inquiry__input"
+									id="phone"
+									placeholder="Enter Phone Number"
+								/>
+							</div>
+							<div class="property-inquiry__field">
+								<label for="location_form" class="property-inquiry__label">
+									Preferred Location
+								</label>
+								<select
+									class="property-inquiry__select"
+									name="location_form"
+									id="location_form"
+								>
+									<option value="" selected disabled>Select Location</option>
+									<option value="moscow">Moscow</option>
+									<option value="saint-petersburg">Saint Petersburg</option>
+									<option value="krasnodar">Krasnodar</option>
+								</select>
+							</div>
+							<div class="property-inquiry__field">
+								<label for="type_form" class="property-inquiry__label">
+									Property Type
+								</label>
+								<select
+									class="property-inquiry__select"
+									name="type_form"
+									id="type_form"
+								>
+									<option value="" selected disabled>
+										Select Property Type
+									</option>
+									<option value="apartment">Apartment</option>
+									<option value="house">House</option>
+									<option value="villa">Villa</option>
+								</select>
+							</div>
+							<div class="property-inquiry__field">
+								<label for="bathrooms__form" class="property-inquiry__label">
+									No. of Bathrooms
+								</label>
+								<select
+									class="property-inquiry__select"
+									name="bathrooms__form"
+									id="bathrooms__form"
+								>
+									<option value="" selected disabled>
+										Select no. of Bathrooms
+									</option>
+									<option value="moscow">Huge</option>
+									<option value="saint-petersburg">Medium</option>
+									<option value="krasnodar">Small</option>
+								</select>
+							</div>
+							<div class="property-inquiry__field">
+								<label for="bedrooms__form" class="property-inquiry__label">
+									No. of Bedrooms
+								</label>
+								<select
+									class="property-inquiry__select"
+									name="bedrooms_form"
+									id="bedrooms_form"
+								>
+									<option value="" selected disabled>
+										Select no. of Bedrooms
+									</option>
+									<option value="apartment">Rich</option>
+									<option value="house">Medium</option>
+									<option value="villa">Poor</option>
+								</select>
+							</div>
+							<div
+								class="property-inquiry__field property-inquiry__field-budget"
+							>
+								<label for="budget" class="property-inquiry__label">
+									Budget
+								</label>
+								<select
+									class="property-inquiry__select"
+									name="budget"
+									id="budget"
+								>
+									<option value="" selected disabled>Select Budget</option>
+									<option value="0-100k">$0 – $100k</option>
+									<option value="100k-500k">$100k – $500k</option>
+									<option value="500k-1m">$500k – $1M</option>
+								</select>
+							</div>
+							<div
+								class="property-inquiry__field property-inquiry__field-preffered_contact"
+							>
+								<fieldset class="property-inquiry__fieldset">
+									<legend>Preferred Contact Method</legend>
+									<div class="property-inquiry__fieldset__wrapper">
 										<label
 											for="variant-tel"
 											class="property-inquiry__label-fieldset"
-											><span> Enter Your Number</span>
+										>
+											<span class="property-inquiry__label-fieldset__tel">
+												Enter Your Number
+											</span>
 											<input
+												class="select-variant"
 												type="radio"
-												id="variant-number"
+												id="variant-tel"
 												value="number"
 												name="variant"
 											/>
@@ -550,34 +567,42 @@
 										<label
 											for="variant-email"
 											class="property-inquiry__label-fieldset"
-											><span> Enter Your Email</span>
+										>
+											<span class="property-inquiry__text-fieldset">
+												Enter Your Email
+											</span>
 											<input
+												class="select-variant"
 												type="radio"
 												id="variant-email"
 												value="email"
 												name="variant"
 											/>
 										</label>
-									</fieldset>
-								</div>
+									</div>
+								</fieldset>
 							</div>
-							<div class="property-inquiry__fourth">
-								<div class="property-inquiry__field">
-									<label value="message" for="message">Message</label>
-									<input type="text" id="message" />
-								</div>
+							<div class="property-inquiry__field property-inquiry__field-msg">
+								<label for="message" class="property-inquiry__label"
+									>Message</label
+								>
+								<textarea
+									class="property-inquiry__input property-inquiry__textarea"
+									id="message"
+									placeholder="Enter your Message here.."
+								></textarea>
 							</div>
-							<div class="property-inquiry__field">
-								<div class="property-inquiry__checkbox-wrapper">
-									<input type="checkbox" />
-									<p class="property-inquiry__checkbox-text">
-										I agree with Terms of Use and Privacy Policy
-									</p>
-								</div>
-								<button class="property-inquiry__checkbox-btn" type="submit">
-									Send Your Message
-								</button>
+						</div>
+						<div class="property-inquiry__field property-inquiry__field-terms">
+							<div class="property-inquiry__checkbox-wrapper">
+								<input type="checkbox" class="property-inquiry__checkbox" checked required/>
+								<p class="property-inquiry__checkbox-text">
+									I agree with <a href="./terms.html">Terms of Use</a> and <a href="./privacy.html">Privacy Policy</a>
+								</p>
 							</div>
+							<button class="property-inquiry__checkbox-btn" type="submit">
+								Send Your Message
+							</button>
 						</div>
 					</form>
 				</div>

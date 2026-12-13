@@ -13,6 +13,9 @@
 /* GLOBALS */
 @import url('./css/header.css');
 @import url('./css/footer.css');
+@import url('./css/terms.css');
+@import url('./css/privacy.css');
+@import url('./css/legal.css');
 
 /*====*/
 
@@ -37,3 +40,4 @@
 @import url('./css/properties/hero-prop.css');
 @import url('./css/properties/possibility.css');
 @import url('./css/properties/property-inquiry.css');
+
