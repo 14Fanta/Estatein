@@ -33,6 +33,10 @@
 .footer__property-desc {
 	flex-basis: 70%;
 }
+/* ========================================
+   Footer property button
+======================================== */
+
 a.footer__property-button {
 	display: flex;
 	justify-content: center;
@@ -41,10 +45,32 @@ a.footer__property-button {
 	padding: 18px 24px;
 	font-size: 18px;
 	border-radius: 10px;
-	background-color: var(--purple-60);
 	border: 1px solid var(--grey-15);
-	transition: all var(--transition-time);
+
+	background-color: var(--purple-60);
+
+	background-image: linear-gradient(
+		115deg,
+		transparent 40%,
+		rgba(255, 255, 255, 0.32) 50%,
+		transparent 60%
+	);
+	background-repeat: no-repeat;
+	background-size: 250% 100%;
+	background-position: 100% 0;
+
+	transition:
+		background-position 0.6s ease,
+		opacity var(--transition-time) ease,
+		color var(--transition-time) ease;
 }
+
+@media (any-hover: hover) {
+	a.footer__property-button:hover {
+		background-position: 0 0;
+	}
+}
+
 a.footer__property-button:active {
 	color: #969696;
 	background-color: #4a09f0;
@@ -67,6 +93,18 @@ a.footer__property-button:active {
 	border: 1px solid var(--grey-15);
 	border-radius: 12px;
 }
+
+.footer__form button {
+  color:var(--absolute-white);
+  transition: var(--transition);
+}
+.footer__form button:hover {
+  color:var(--purple-60);
+}
+.footer__form button > svg {
+  fill:currentColor;
+}
+
 
 .footer__form-input {
 	width: 80%;

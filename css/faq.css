@@ -8,7 +8,18 @@ section.faq {
 .faq__cards-container {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(358px, 1fr));
+  gap: 30px;
 }
+
+@media (max-width: 1440px) {
+  .faq__cards-container {
+
+  gap: 20px;
+
+}
+
+}
+
 article.faq__card-card > main > p {
 	color: var(--grey-60);
 }
@@ -63,5 +74,38 @@ article.faq__card-card > footer > a {
 @media (width <=442px) {
 	.faq__card-card {
 		align-items: flex-start;
+	}
+}
+
+@media (max-width: 930px) {
+	.faq__cards-container {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.faq__card-card:last-child {
+		width: auto;
+		max-width: none;
+	}
+}
+
+@media (max-width: 640px) {
+	.faq__cards-container {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.faq__card-card {
+		min-width: 0;
+		padding: 22px;
+	}
+
+	.faq__card-card:last-child {
+		grid-column: auto;
+		justify-self: stretch;
+	}
+}
+
+@media (max-width: 390px) {
+	.faq__card-card {
+		padding: 18px;
 	}
 }

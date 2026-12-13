@@ -1,1 +1,84 @@
-.clients__container{position:relative}.clients__wrapper{display:grid;grid-template-columns:repeat(auto-fit,minmax(358px,1fr));}.clients__wrapper-comment{display:flex;flex-direction:column;gap:40px;justify-content:center;align-items:flex-start;border:1px solid var(--grey-15);border-radius:10px;padding:40px}.clients__wrapper-comment--hidden{display:none;visibility:hidden}.clients__wrapper-rate{display:flex;justify-content:left;align-items:center;gap:10px}.clients__wrapper-star{display:inline-block;vertical-align:middle;text-align:center;width:44px;height:44px;border:1px solid var(--grey-15);border-radius:100px;padding:10px}.clients__wrapper-information{display:flex;flex-direction:column;gap:14px}.clients__wrapper-author{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.clients__wrapper-name{font-size:20px;font-weight:500}
+.clients__container {
+	position: relative;
+}
+.clients__wrapper {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(358px, 1fr));
+  gap: 30px;
+}
+
+@media (max-width: 1440px) {
+  .clients__wrapper {
+  gap: 20px;
+}
+
+}
+
+.clients__wrapper-comment {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	justify-content: center;
+	align-items: flex-start;
+	border: 1px solid var(--grey-15);
+	border-radius: 10px;
+	padding: 40px;
+}
+.clients__wrapper-comment--hidden {
+	display: none;
+	visibility: hidden;
+}
+.clients__wrapper-rate {
+	display: flex;
+	justify-content: left;
+	align-items: center;
+	gap: 10px;
+}
+.clients__wrapper-star {
+	display: inline-block;
+	vertical-align: middle;
+	text-align: center;
+	width: 44px;
+	height: 44px;
+	border: 1px solid var(--grey-15);
+	border-radius: 100px;
+	padding: 10px;
+}
+.clients__wrapper-information {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+.clients__wrapper-author {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 10px;
+}
+.clients__wrapper-name {
+	font-size: 20px;
+	font-weight: 500;
+}
+
+@media (max-width: 930px) {
+	.clients__wrapper {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 640px) {
+	.clients__wrapper {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.clients__wrapper-comment {
+		min-width: 0;
+		padding: 22px;
+	}
+}
+
+@media (max-width: 390px) {
+	.clients__wrapper-comment {
+		padding: 18px;
+	}
+}

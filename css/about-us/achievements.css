@@ -121,3 +121,37 @@
 }
   
 }
+
+@media (max-width: 930px) {
+	.achievements__list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.achievements__item:last-child {
+		grid-column: 1 / -1;
+		width: 100%;
+		max-width: none;
+	}
+}
+
+@media (max-width: 640px) {
+	.achievements__list {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.achievements__item,
+	.achievements__item:last-child {
+		min-width: 0;
+		grid-column: auto;
+		justify-self: stretch;
+		width: auto;
+		padding: 22px;
+	}
+}
+
+@media (max-width: 390px) {
+	.achievements__item,
+	.achievements__item:last-child {
+		padding: 18px;
+	}
+}

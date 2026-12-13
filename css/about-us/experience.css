@@ -151,3 +151,32 @@
 }
 
 }
+
+@media (max-width: 930px) {
+	.experience__list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.experience__item {
+		width: 100%;
+		min-width: 0;
+	}
+}
+
+@media (max-width: 640px) {
+	.experience__list {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.experience__item-content {
+		height: auto;
+		min-height: 220px;
+		padding: 24px;
+	}
+}
+
+@media (max-width: 390px) {
+	.experience__item-content {
+		padding: 18px;
+	}
+}

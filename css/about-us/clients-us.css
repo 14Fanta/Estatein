@@ -406,3 +406,34 @@ section.clients-us {
 		left: 42%;
 	}
 }
+
+@media (max-width: 640px) {
+	.clients-us__card-post {
+		max-width: none;
+		padding: 20px;
+	}
+
+	.clients-us__card-footer__wrapper {
+		padding: 16px;
+	}
+
+	.clients-us__card-main {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 14px;
+	}
+
+	.clients-us__card-domain {
+		padding: 0 0 14px;
+		border-bottom: 1px solid var(--grey-15);
+	}
+
+	.clients-us__card-category {
+		padding: 0;
+		border-left: 0;
+	}
+
+	.clients-us__card-domain__title,
+	.clients-us__card-category__title {
+		overflow-wrap: anywhere;
+	}
+}

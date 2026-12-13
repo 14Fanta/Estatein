@@ -217,3 +217,14 @@
 		transition: none;
 	}
 }
+
+@media (max-width: 640px) {
+	.our-journey__list {
+		width: 100%;
+		padding: 20px;
+	}
+
+	.our-journey-title {
+		white-space: normal;
+	}
+}
